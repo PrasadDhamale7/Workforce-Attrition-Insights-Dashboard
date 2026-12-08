@@ -1,117 +1,226 @@
 # HR Employee Attrition Analysis Dashboard | Power BI
 
-## Project Overview
+## 📊 Project Overview
 
-The **HR Employee Attrition Analysis Dashboard** is an interactive Power BI project designed to analyze employee attrition, workforce demographics, and employee-related factors associated with turnover.
+This project focuses on analyzing employee attrition using **Power BI**. The goal is to understand employee turnover, identify workforce segments with higher attrition, and explore patterns associated with employees leaving the organization.
 
-The dashboard helps HR teams monitor workforce metrics, identify employee groups with higher attrition, and explore trends across departments, age groups, job roles, education fields, and job satisfaction to support data-driven retention decisions.
+The dashboard provides an interactive view of employee demographics, departments, job satisfaction, overtime, tenure, monthly income, and promotion history.
 
-## Repository Contents
+The analysis is descriptive and is intended to help HR teams identify areas that may require further investigation and support data-driven employee retention decisions.
 
-| File | Description |
-|---|---|
-| `HR Employee Attrition dashboard.pbix` | Power BI dashboard containing data transformations, DAX calculations, KPIs, and interactive visualizations. |
-| `hremployeeattritionanalysis.csv` | Original dataset containing employee information used for the analysis. |
+## 🎯 Project Objectives
 
-## Key Performance Indicators (KPIs)
+- Analyze overall employee attrition and attrition rates.
+- Understand attrition across departments, age groups, gender, and education fields.
+- Explore the relationship between attrition and overtime.
+- Analyze attrition across different employee tenure groups.
+- Examine attrition patterns across monthly income bands.
+- Investigate attrition rates based on years since the last promotion.
+- Present findings through an interactive Power BI dashboard.
 
-| Metric | Value |
-|---|---:|
-| Total Employees | 1,470 |
-| Employees Left (Attrition) | 237 |
-| Active Employees | 1,233 |
-| Attrition Rate | 16.12% |
-| Average Employee Age | 37 |
+## 📁 Dataset Information
 
-## Dashboard Analysis
+- **Dataset:** HR Employee Attrition Analysis
+- **Total Records:** 1,470 employees
+- **Total Attributes:** 35 columns
+- **Unit of Analysis:** One row represents one employee.
 
-### 1. Department-wise Attrition
-Analyzes attrition across Research & Development, Sales, and Human Resources departments to compare employee distribution and attrition patterns.
+The dataset includes information about:
 
-### 2. Employee Age Group Analysis
-Employees are categorized into four age groups:
-- 18–30
-- 31–40
-- 41–50
-- 51+
+- Employee demographics
+- Department and job role
+- Education and marital status
+- Monthly income
+- Job satisfaction and work-life balance
+- Overtime
+- Years at company and years in current role
+- Years since last promotion
+- Employee attrition status
 
-The 31–40 age group represents the largest workforce segment, while younger employees show higher attrition.
+## 🛠️ Tools and Technologies
 
-### 3. Job Satisfaction Analysis
-Evaluates job satisfaction levels across different job roles, helping identify roles with lower satisfaction scores and explore their relationship with employee attrition.
-
-### 4. Education Field-wise Attrition
-Analyzes attrition across education fields:
-- Life Sciences
-- Medical
-- Marketing
-- Technical Degree
-- Human Resources
-- Other
-
-Employees from Life Sciences and Medical backgrounds show higher attrition counts.
-
-### 5. Attrition by Gender and Age Group
-Explores attrition patterns across gender and age groups to understand workforce turnover among different employee demographics.
-
-## Key Insights
-
-- The overall attrition rate is **16.12%**, with 237 employees leaving out of 1,470.
-- The 31–40 age group represents the largest workforce segment.
-- Employees aged 18–30 show higher attrition.
-- Research & Development has the largest employee population and notable attrition.
-- Life Sciences has the highest attrition count among education fields.
-- Overtime, lower job satisfaction, and shorter tenure show patterns associated with attrition.
-
-## Data Preparation & Transformation
-
-- Reviewed dataset structure, columns, data types, and consistency.
-- Removed unnecessary columns such as `Over18` and `StandardHours`, which contained constant values.
-- Retained `EmployeeCount` for employee count aggregation.
-- Used Power Query for data preparation and transformation.
-- Created an **Age Group** calculated column using DAX.
-- Created attrition-related calculations and KPI measures.
-- Validated employee counts and attrition calculations.
-
-## Tools & Technologies
-
-- **Power BI Desktop** – Dashboard development and visualization
+- **Power BI Desktop** – Dashboard development and data visualization
 - **Power Query** – Data cleaning and transformation
-- **DAX** – Measures, calculated columns, and KPI calculations
-- **Data Visualization** – KPI cards, charts, matrix, and slicers
-- **Microsoft Excel / CSV** – Dataset handling
+- **DAX** – Calculated columns and measures
+- **Microsoft Excel / CSV** – Dataset storage and initial data access
+- **GitHub** – Project documentation and portfolio presentation
 
-## Skills Demonstrated
+## 🔄 Project Workflow
 
-- Data Cleaning & Transformation
-- Data Analysis
-- DAX Measures & Calculated Columns
-- Data Visualization
-- Dashboard Design
-- HR Analytics
-- Business Intelligence Reporting
-- Insight Generation
-- Data-Driven Decision Making
+1. **Data Understanding:** Reviewed the dataset, its columns, and employee information.
+2. **Data Cleaning:** Used Power Query to prepare the dataset and removed constant columns such as `Over18` and `StandardHours`.
+3. **Data Transformation:** Created age groups, tenure groups, monthly income bands, and promotion groups for analysis.
+4. **DAX Calculations:** Created measures to calculate total employees, attrition count, active employees, and attrition rate.
+5. **Data Visualization:** Developed interactive charts, tables, and KPI cards in Power BI.
+6. **Analysis:** Explored attrition patterns across different employee and workplace factors.
 
-## Recommendations
+## 📌 Key Performance Indicators (KPIs)
 
-- Strengthen onboarding and retention programs for younger and newer employees.
-- Review overtime and workload distribution.
-- Monitor employee satisfaction across job roles.
-- Develop targeted retention strategies for departments with notable attrition.
-- Encourage career development and employee engagement initiatives.
+The dashboard contains two pages with different KPI purposes.
 
-## How to Use
+### Page 1 – Workforce Overview
 
-1. Download the `.pbix` file from this repository.
-2. Open it using Microsoft Power BI Desktop.
-3. Use dashboard slicers and filters to explore attrition by department, age group, job role, gender, and other employee categories.
+| KPI               | Result |
+| ----------------- | -----: |
+| Overall Employees |  1,470 |
+| Employees Left    |    237 |
+| Attrition Rate    | 16.12% |
+| Active Employees  |  1,233 |
 
-## Project Limitation
+### Page 2 – Attrition Factors
 
-This project focuses on historical descriptive analysis. It identifies attrition patterns and associations but does not establish causation or predict future employee attrition.
+| KPI                                     | Result |
+| --------------------------------------- | -----: |
+| Average Age of Leavers                  |     34 |
+| Average Years at Current Role (Leavers) |    2.9 |
+| Average Years of Experience (Leavers)   |    8.2 |
 
-## Author
+*The Page 2 cards summarize the average characteristics of employees who left.*
 
-**Prasad**  
-Aspiring Data Analyst | Power BI | Data Analytics | Business Intelligence
+## 📊 Dashboard Pages
+
+### Page 1 – Workforce Overview
+
+This page provides a high-level overview of employee attrition and workforce distribution.
+
+**Visualizations included:**
+
+- KPI cards for overall employees, employees left, attrition rate, and active employees.
+- Department-wise attrition count.
+- Employee distribution by age group and gender.
+- Job satisfaction rating by job role.
+- Attrition count by education field.
+- Employees left by gender across age groups.
+
+**Key Findings:**
+
+- Out of 1,470 employees, 237 left the organization.
+- The overall attrition rate is 16.12%.
+- The 31–40 age group represents the largest employee segment, with 619 employees.
+- The 18–30 age group has the highest attrition rate at 25.91%.
+- Research & Development has the highest attrition count, with 133 employees leaving.
+- Sales has the highest department-level attrition rate at 20.63%.
+- Life Sciences has the highest attrition count by education field, with 89 employees.
+
+### Page 2 – Attrition Factors
+
+This page explores patterns associated with employee attrition across overtime, tenure, monthly income, and promotion history.
+
+**Visualizations included:**
+
+- Average age of leavers.
+- Average years at current role.
+- Average years of experience.
+- Attrition rate by overtime.
+- Attrition rate by tenure group.
+- Attrition rate by monthly income band.
+- Attrition rate by years since last promotion.
+
+**Key Findings:**
+
+**1. Overtime**
+
+- Employees working overtime have an attrition rate of 30.53%.
+- Employees not working overtime have an attrition rate of 10.44%.
+- The overtime group has a noticeably higher attrition rate.
+
+**2. Years at Company (Tenure)**
+
+- Employees with 0–1 years at the company have the highest attrition rate at 34.88%.
+- The rate generally decreases across the longer-tenure groups, although it increases slightly in the 21+ years group.
+
+**3. Monthly Income**
+
+- Employees in the 0–3,000 income band have the highest attrition rate at 28.61%.
+- The 3,001–5,000 band has a rate of 14.12%.
+- The 5,001–8,000 band has a rate of 10.00%.
+- The 8,001+ band has a rate of 10.50%.
+
+**4. Years Since Last Promotion**
+
+- The 6–10 years group has the highest attrition rate at 18.12%.
+- The 2–3 years group has a rate of 17.06%.
+- The 0–1 years group has a rate of 16.95%.
+- The 11+ years group has a rate of 12.12%.
+
+## 🔍 Business Recommendations
+
+Based on the observed patterns, HR teams could consider:
+
+- Reviewing overtime practices and employee workloads.
+- Strengthening onboarding and support for employees in their first years.
+- Reviewing compensation structures, particularly for lower-income employee groups.
+- Evaluating career development and promotion opportunities.
+- Monitoring employee satisfaction and work-life balance.
+- Conducting exit interviews to understand the actual reasons behind employee departures.
+
+These recommendations are areas for further investigation, not proven causes of attrition.
+
+## 🎛️ Dashboard Interactivity
+
+Both dashboard pages include slicers for:
+
+- Department
+- Age Group
+- Gender
+
+The slicers interact with the dashboard visuals, allowing users to explore attrition patterns for different employee groups.
+
+Users can compare results across departments, age groups, and genders without changing the underlying report.
+
+## 📈 DAX Measures
+
+The following measures were used in the analysis.
+
+**Total Employees**
+
+```dax
+Total Employees =
+SUM(hremployeeattritionanalysis[EmployeeCount])
+```
+
+**Attrition Count**
+
+```dax
+Attrition Count =
+SUM(hremployeeattritionanalysis[Attrition Count])
+```
+
+**Active Employees**
+
+```dax
+Active Employees =
+[Total Employees] - [Attrition Count]
+```
+
+**Attrition Rate**
+
+```dax
+Attrition Rate =
+DIVIDE([Attrition Count], [Total Employees], 0)
+```
+
+The attrition rate measure is formatted as a percentage.
+
+## ⚠️ Project Limitations
+
+- The dataset does not contain a direct reason-for-leaving field.
+- The analysis identifies patterns and associations, not confirmed causes of employee attrition.
+- The project is descriptive and does not use predictive modelling.
+- Findings are based on the available dataset and may not represent current workforce conditions.
+
+## 💡 Conclusion
+
+This project demonstrates how Power BI can be used to transform employee data into meaningful HR insights.
+
+The dashboard highlights employee attrition patterns across demographics, departments, overtime, tenure, income, and promotion history. It helps identify workforce segments with higher attrition rates and provides a starting point for further HR investigation.
+
+The project also demonstrates practical skills in data cleaning, data transformation, DAX calculations, data visualization, and interactive dashboard development.
+
+---
+
+**Project Type:** Data Analytics | HR Analytics | Power BI Dashboard
+
+**Author:** Prasad Dhamale
+
+**Tools:** Power BI, Power Query, DAX, Excel, GitHub
